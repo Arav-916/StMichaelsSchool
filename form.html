@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St Michael's School</title>
+    <style>
+         body {
+            color: rgba(175, 35, 35);
+            background-color: #f4f4f4;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            color: white;
+            background: rgba(175, 35, 35);
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+        button {
+            color: white;
+            text-align: center;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 2px solid transparent;
+            margin: 10px;
+            cursor: pointer;
+            background-color: rgba(175, 35, 35);
+            transition: padding 0.5s ease, font-size 0.5s ease, background-color 0.5s ease, color 0.5s ease;
+        }
+        button:hover {
+            background-color: white;
+            color: rgba(175, 35, 35);
+            font-size: larger;
+            padding: 15px 25px;
+        }
+        form {
+            border-radius: 30px;
+            color: rgba(175, 35, 35);
+            font-size: larger;
+            text-align: center;
+            padding: 20px;
+            margin: 10px auto;
+            display: inline-block; /* Centers the form block */
+        }
+        table {
+            margin: 0 auto; /* Centers the table within the form */
+            border-spacing: 15px; /* Adds nice spacing between rows */
+        }
+        label {
+            background-color: rgb(167, 70, 70);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 10px;
+            display: inline-block;
+            width: 80px; /* Increased to comfortably fit the text */
+            text-align: right;
+        }
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Registration Form</h1>
+    </header>
+
+    <form>
+        <table>
+            <tr>
+                <td><label>Name</label></td>
+                <td><input type="text" placeholder=""></td>
+            </tr>
+            <tr>
+                <td><label>Class</label></td> 
+                <td><input type="text" placeholder=""></td>
+            </tr>
+            <tr>
+                <td><label>DOB</label></td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td><label>EMail</label></td> 
+                <td><input type="email" placeholder=""></td>
+            </tr>
+            <tr>
+                <td><label>Contact</label></td> 
+                <td><input type="tel" placeholder=""></td>
+            </tr>
+        </table>
+    </form>
+    
+    <br><a href="admission.html"><button>Back</button></a>
+</body>
+</html>
